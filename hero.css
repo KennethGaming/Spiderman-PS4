@@ -1,0 +1,40 @@
+body{
+    background-color: red;
+    color: white;
+    p {
+        font-style: italic; /* normal | italic | oblique */
+    }
+}
+
+.button{
+    float: right;
+    text-align: center;
+    width:  200px;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none; /* removes underline */
+    display: inline-block;
+}
+.title {
+    font-style: italic; /* normal | italic | oblique */
+    text-align: center;
+}
+img{
+    border: 3px solid #333;
+    border-radius: 8px;
+    box-shadow: 5px 5px 10px black;
+    width: 75%;
+}
+
+.button3{
+    text-align: center;
+    width: 170px;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none; /* removes underline */
+    display: inline-block;
+}
